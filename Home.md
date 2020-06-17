@@ -1,4 +1,4 @@
-Planning notes/brainstorming:
+Planning/brainstorming notes:
 
 An MMO browser game. no real “graphics”. Just buttons and text. Maybe a clicker game? Or a city-builder. RPG-like with customizable skills/traits. Maybe some sort of economy and trading system for resources.
 
